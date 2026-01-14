@@ -62,7 +62,7 @@ I am a **beginner data analyst** with hands-on experience in data cleaning, expl
 
 ## 📫 Contact
 - GitHub: https://github.com/Sameh-Hawamdah
-- LinkedIn: https://www.linkedin.com/in/sameh-hawamdah
+- LinkedIn: ---
 
 ---
 
